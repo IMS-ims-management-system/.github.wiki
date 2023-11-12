@@ -1,5 +1,6 @@
-[기본 규칙]
-[규칙](https://github.com/IMS-ims-management-system/.github/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99-%EB%B0%8F-%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%A0%95%EB%A6%AC)
+[기본 규칙]  
+
+[규칙](https://github.com/IMS-ims-management-system/.github/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99-%EB%B0%8F-%EC%BB%A8%EB%B2%A4%EC%85%98-%EC%A0%95%EB%A6%AC)  
 
 [회의록]
 
