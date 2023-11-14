@@ -4,7 +4,7 @@
 
 [회의록]
 
-[11월 5일](https://github.com/IMS-ims-management-system/.github/wiki/11%EC%9B%94-5%EC%9D%BC)  
+[11월 5일](https://github.com/IMS-ims-management-system/.github/tree/main/base%20design)  
 [11월 12일](https://github.com/IMS-ims-management-system/.github/tree/main/2023-11-12)  
 
 [데일리]
